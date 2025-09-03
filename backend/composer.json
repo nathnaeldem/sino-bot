@@ -1,0 +1,18 @@
+{
+    "name": "sinobot/marketplace-backend",
+    "description": "Backend API for SinoBot Construction Materials & Vehicle Rental Marketplace",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "firebase/php-jwt": "^6.0",
+        "phpmailer/phpmailer": "^6.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "SinoBot\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
